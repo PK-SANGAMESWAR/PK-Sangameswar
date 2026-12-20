@@ -25,7 +25,6 @@
   <a href="#research">Research</a> ·
   <a href="#projects">Projects</a> ·
   <a href="#experience">Experience</a> ·
-  <a href="#education">Education</a> ·
   <a href="#skills">Skills</a> ·
   <a href="#contact">Contact</a>
 </p>
@@ -122,16 +121,6 @@ Power grids lose sensors in the field. I showed that the most accurate STGNNs ar
 
 **Web Development & Database Intern** · Lytty Ventures Pvt. Ltd. · Palakkad · *Jul 2024*
 - Wrote SQL reporting queries over a 1,000+ record employee database and built HTML interfaces under Git/GitHub.
-
----
-
-<a id="education"></a>
-<h3 align="center">🎓 Education</h3>
-
-| Degree | Institution | Years | CGPA |
-|---|---|---|---|
-| M.Tech, Artificial Intelligence | Amrita Vishwa Vidyapeetham | 2025 – 2027 (expected) | 7.7 / 10 |
-| B.Tech, Computer Science & Engineering | Ahalia School of Engineering and Technology | 2021 – 2025 | 7.27 / 10 |
 
 ---
 
