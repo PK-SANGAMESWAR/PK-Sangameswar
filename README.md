@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/pk-sangameswar"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:sangameswarpk@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/PK-SANGAMESWAR/PK-Sangameswar/blob/main/assets/resume.pdf"><img src="https://img.shields.io/badge/Résumé-FFFFFF?style=for-the-badge&logo=readdotcv&logoColor=black" alt="Resume" /></a>
+  <a href="https://github.com/PK-SANGAMESWAR/PK-Sangameswar/blob/main/assets/SANGAMESWAR-RESUME.pdf"><img src="https://img.shields.io/badge/Résumé-FFFFFF?style=for-the-badge&logo=readdotcv&logoColor=black" alt="Resume" /></a>
 </p>
 
 <p align="center">
